@@ -1,1 +1,3 @@
-# jstars_2026
+# JSTARS 2026
+
+Manuscript code.
